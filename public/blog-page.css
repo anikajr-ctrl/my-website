@@ -514,3 +514,10 @@ img:hover {
   display: block;      
   margin: 0 auto;
 }
+
+.pumpkin-pre {
+  height: auto;  
+  width: 400px;     
+  display: block;      
+  margin: 0 auto;
+}
