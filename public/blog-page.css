@@ -521,3 +521,16 @@ img:hover {
   display: block;      
   margin: 0 auto;
 }
+
+.charcuterie {
+  height: auto;  
+  width: 300px;     
+  display: block;      
+  margin: 0 auto;
+}
+
+.mistletoe {
+  height: auto;  
+  width: 30px;          
+  margin: 0 auto;
+}
